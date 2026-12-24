@@ -15,13 +15,6 @@ export const metadata: Metadata = {
 
 const projects = [
   {
-    name: "Sorano",
-    type: "SaaS",
-    description:
-      "Social media scheduling Roadmap, changelog and community votes for your product.",
-    url: "https://sorano.space",
-  },
-  {
     name: "Kiroka",
     type: "B2C",
     description:
